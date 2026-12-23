@@ -52,8 +52,8 @@ npm run dev
 This project includes [`render.yaml`](./render.yaml) so **both** the React Dashboard, FastAPI Backend, WebSockets, Health Check (`/api/health`), and Swagger Docs (`/docs`) deploy together on **one single HTTPS URL**:
 
 1. Go to [render.com](https://render.com) → **New +** → **Blueprint**.
-2. Connect this GitHub repository (`sonampandey111/smart-notes-ai`).
-3. Render automatically detects `sentinel-ai/render.yaml` and deploys everything with SQLite fallback (or add `MONGO_URI` for MongoDB Atlas).
+2. Connect this GitHub repository (`sonampandey111/real-time-threat`).
+3. Render automatically detects `render.yaml` and deploys everything with SQLite fallback (or add `MONGO_URI` for MongoDB Atlas).
 
 ## Docker Compose (with MongoDB)
 
