@@ -1,5 +1,14 @@
 # SentinelAI — AI-Powered Real-Time Cyber Threat Detection & Intelligence Platform
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-SentinelAI%20Dashboard-06b6d4?style=for-the-badge&logo=render&logoColor=white)](https://real-time-threat-97y8.onrender.com)
+[![API Docs](https://img.shields.io/badge/Swagger-API%20Docs-22c55e?style=for-the-badge&logo=fastapi&logoColor=white)](https://real-time-threat-97y8.onrender.com/docs)
+
+- **Live Dashboard:** https://real-time-threat-97y8.onrender.com
+- **API Docs (Swagger):** https://real-time-threat-97y8.onrender.com/docs
+- **Health Check:** https://real-time-threat-97y8.onrender.com/api/health
+
+> *(Note: Hosted on Render Free tier — first load after idle may take ~30–50 seconds to wake up.)*
+
 A modern, full-stack **defensive cybersecurity & SOC (Security Operations Center)** platform built with **FastAPI, Scikit-learn, WebSockets, MongoDB/SQLite, React, and Chart.js**.
 
 > **Honest Real-Time vs. Simulation Design:** SentinelAI clearly tags every event as **`LIVE`** (real host telemetry, API ingestion, uploaded file/URL/IP scans) or **`SIMULATION`** (safe RFC 5737 documentation IPs `192.0.2.x`, `198.51.100.x`, `203.0.113.x` for demos and testing).
